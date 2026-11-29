@@ -1,5 +1,5 @@
 # Correcao primeira issue
-resource "aws_flow_log" "example" {
+resource "aws_flow_log" "examples" {
 log_destination      = "arn:aws:s3:::terraform-state-alex-clc16-590183672701-us-east-1-an"
   log_destination_type = "s3"
   traffic_type         = "ALL"
