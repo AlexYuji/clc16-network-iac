@@ -1,3 +1,10 @@
+output "vpc_name" {
+  value       = "var.vpc_name"
+  sensitive   = true
+  description = "Nome da VPC"
+}
+
+
 output "vpc_id" {
   description = "ID da VPC"
   value       = aws_vpc.clc_vpc.id
